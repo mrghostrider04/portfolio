@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Karthik S. - Computer Engineering Student specializing in AI/ML, Full Stack Web Development, and Classical Singing.">
+    <meta name="keywords"
+        content="Karthik S, Computer Engineering, Portfolio, AI/ML, Full Stack Developer, Classical Singer, Hackathons, Goa">
+    <meta name="author" content="Karthik S.">
+    <title>Karthik S. | Creative AI Engineer & Classical Vocalist Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="gradient-text">KARTHIK</span>.S
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#hackathons" class="nav-link">Hackathons</a>
+                <a href="#certifications" class="nav-link">Credentials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-wrapper">
+                    <div class="hero-content">
+                        <div class="badge-glow">Welcome to my digital space</div>
+                        <h1 class="hero-title">
+                            Hi, I'm <span class="gradient-text">Karthik S.</span>
+                        </h1>
+                        <h2 class="hero-subtitle">
+                            I am a <span id="typewriter" class="accent-text"></span>
+                        </h2>
+                        <p class="hero-description">
+                            A passionate Computer Engineering student minoring in AI/ML. I bridge logical programming
+                            with creative performance, blending deep-learning architecture with a 15-year legacy of
+                            Classical Indian Vocal music.
+                        </p>
+
+                        <div class="social-links-glow">
+                            <a href="https://github.com/karthikbro2004" target="_blank" class="social-icon"
+                                title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com/in/karthikbro2004" target="_blank" class="social-icon"
+                                title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:karthikbro2004@gmail.com" class="social-icon" title="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                            <a href="tel:+918281274071" class="social-icon" title="Phone"><i
+                                    class="fas fa-phone"></i></a>
+                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> Goa, India</span>
+                        </div>
+
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">Explore Projects <i
+                                    class="fas fa-arrow-right"></i></a>
+                            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="visual-orbit">
+                            <div class="orbit-circle c1"></div>
+                            <div class="orbit-circle c2"></div>
+                            <div class="orbit-circle c3"></div>
+                            <div class="visual-card-wrapper glass-panel">
+                                <div class="visual-card-header">
+                                    <span class="card-dot red"></span>
+                                    <span class="card-dot yellow"></span>
+                                    <span class="card-dot green"></span>
+                                    <span class="card-title-text"><i class="fas fa-terminal"></i> karthik_core.py</span>
+                                </div>
+                                <div class="visual-card-body">
+                                    <pre><code><span class="keyword">class</span> <span class="class-name">Karthik</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="variable">self</span>):
+        <span class="variable">self</span>.role = <span class="string">"AI/ML Engineer"</span>
+        <span class="variable">self</span>.singing_exp = <span class="number">15</span>  <span class="comment"># Years of Classical Vocal</span>
+        <span class="variable">self</span>.current_focus = [
+            <span class="string">"Deep Learning"</span>, 
+            <span class="string">"Full Stack Web"</span>, 
+            <span class="string">"Blockchain"</span>
+        ]
+        
+    <span class="keyword">def</span> <span class="function">create</span>(<span class="variable">self</span>):
+        <span class="keyword">return</span> <span class="string">"Impactful Web Platforms & AI agents"</span></code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About Me">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+            </a>
+        </section>
+
+        <!-- About & Profile Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Personal <span class="gradient-text">Profile</span></h2>
+                <div class="about-grid">
+                    <div class="about-main glass-panel">
+                        <h3>About Me</h3>
+                        <div class="about-content-wrapper">
+                            <div class="about-avatar-container">
+                                <img src="avatar.png?v=4" alt="Karthik S. Avatar" class="profile-avatar">
+                            </div>
+                            <div class="about-text-content">
+                                <p style="margin-bottom: 0;">I am currently pursuing my Bachelor of Engineering in
+                                    Computer Engineering at <strong>Padre
+                                        Conceição College of Engineering, Goa (2023 - 2027)</strong>, with a
+                                    specialization
+                                    Honours in Artificial Intelligence and Machine Learning. I enjoy exploring emerging
+                                    technologies, building intelligent agents, and upskilling in full-stack
+                                    architecture.</p>
+                            </div>
+                        </div>
+
+                        <div class="profile-quick-stats">
+                            <div class="stat-box">
+                                <span class="stat-num">2027</span>
+                                <span class="stat-label">Graduating Year</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">4+</span>
+                                <span class="stat-label">Hackathons Placed</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-num">15+</span>
+                                <span class="stat-label">Years of Indian Classical Singing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Classical Singing Spotlight (Unique Creativity) -->
+                    <div class="singing-spotlight-card glass-panel highlight-border">
+                        <div class="card-badge"><i class="fas fa-music"></i> Creative Dimension</div>
+                        <h3>The Classical Vocalist</h3>
+                        <p>Beyond technology, I am a trained Classical Hindustani/Carnatic singer with over <strong>15
+                                years of performance experience</strong>. This discipline feeds my focus, perseverance,
+                            and aesthetic sense in front-end design.</p>
+
+
+                    </div>
+                </div>
+
+                <!-- Timeline Grid (Education & Experience) -->
+                <div class="timeline-container-grid">
+                    <!-- Academic Column -->
+                    <div class="timeline-column">
+                        <h3 class="subsection-title"><i class="fas fa-graduation-cap"></i> Academic Foundation</h3>
+                        <div class="timeline-cards">
+                            <div class="education-card glass-panel">
+                                <span class="education-date">2023 - 2027</span>
+                                <h4>Bachelor of Engineering in Computer Engineering</h4>
+                                <span class="institution-name">Padre Conceição College of Engineering, Goa</span>
+                                <div class="education-badge">Honours in AI/ML</div>
+                                <p class="education-details">Focused coursework: Data Structures, Algorithms, Databases,
+                                    Computer Systems, Machine Learning, Deep Learning.</p>
+                            </div>
+
+                            <div class="education-card glass-panel" style="margin-top: 1.5rem;">
+                                <span class="education-date">2012 - 2023</span>
+                                <h4>Schooling (Class 10 & 12)</h4>
+                                <span class="institution-name">Kendriya Vidyalaya No. 1, Vasco Goa</span>
+                                <div class="academic-grades">
+                                    <span><strong>Class 10:</strong> 85.8%</span>
+                                    <span><strong>Class 12:</strong> 79.8%</span>
+                                </div>
+                                <p class="education-details">Gained early passion for science and foundations of
+                                    computer science.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Column -->
+                    <div class="timeline-column">
+                        <h3 class="subsection-title"><i class="fas fa-briefcase"></i> Professional Experience</h3>
+                        <div class="timeline-cards">
+                            <!-- IFB Internship -->
+                            <div class="education-card glass-panel highlight-border">
+                                <span class="education-date">03 AUG - 03 OCT 2026</span>
+                                <h4>Software Intern</h4>
+                                <span class="institution-name">IFB Industries</span>
+                                <div class="education-badge"
+                                    style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.2); color: var(--accent-purple);">
+                                    Ac Division</div>
+                                <p class="education-details">Worked on MySQL-based data management and analysis for an
+                                    upcoming company project, along with research and development of a Digital Twin for
+                                    production-line optimization.
+                                </p>
+                            </div>
+
+                            <!-- Bodhami Internship -->
+                            <div class="education-card glass-panel highlight-border" style="margin-top: 1.5rem;">
+                                <span class="education-date">03 AUG - 03 OCT 2026</span>
+                                <h4>Technical Consultant Intern</h4>
+                                <span class="institution-name">Bodhami</span>
+                                <div class="education-badge"
+                                    style="background: rgba(99, 102, 241, 0.1); border-color: rgba(99, 102, 241, 0.2); color: var(--accent-indigo);">
+                                    Consulting</div>
+                                <p class="education-details">Advising on tech stack decisions, reviewing web application
+                                    architecture, and recommending scalable cloud database integrations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <div class="skills-container">
+
+                    <div class="skills-category-card glass-panel">
+                        <div class="category-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Python</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 90%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>JavaScript (ES6+)</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 85%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>C++ (OOP)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 80%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Java</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 70%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>C</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 75%"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card glass-panel">
+                        <div class="category-header">
+                            <i class="fas fa-brain"></i>
+                            <h3>AI/ML & Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Machine Learning / PyTorch</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 85%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Computer Vision (OpenCV)</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 80%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>MongoDB / PostgreSQL</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 85%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>MySQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 80%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Supabase (Backend-as-a-service)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 80%"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card glass-panel">
+                        <div class="category-header">
+                            <i class="fas fa-globe"></i>
+                            <h3>Web & Dev Tools</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>React.js</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 85%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Node.js / Express.js</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 80%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>FastAPI / REST APIs</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 85%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>HTML5 & CSS3 / Tailwind</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 90%"></span></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name-percent">
+                                    <span>Git / Docker / Solidity</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar"><span style="width: 75%"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+
+                <!-- Category Filter Tabs -->
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai-ml">AI/ML & Vision</button>
+                    <button class="filter-btn" data-filter="fullstack">Full-Stack / Web</button>
+                    <button class="filter-btn" data-filter="system">System / OOP</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+
+                    <!-- Project 1: Methane Super-Emitter Detection -->
+                    <div class="project-card glass-panel" data-category="ai-ml">
+                        <div class="project-image-placeholder ml-gradient">
+                            <i class="fas fa-satellite"></i>
+                            <span class="project-tag">AI/ML</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Methane Super-Emitter Detection</h3>
+                            <p class="project-desc">AI-powered satellite plume detection, source attribution, and
+                                emission estimation platform.</p>
+                            <ul class="project-bullets">
+                                <li>Built using Python, FastAPI, PyTorch, OpenCV, React, and Docker.</li>
+                                <li>Interactive monitoring dashboard visualizing gas plumes.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>PyTorch</span>
+                                <span>OpenCV</span>
+                                <span>FastAPI</span>
+                                <span>React</span>
+                                <span>Docker</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthik048789/Nitte" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn"
+                                    data-msg="Live deployment link hosted on Google Drive / staging environment."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: AeroCool OS -->
+                    <div class="project-card glass-panel" data-category="fullstack">
+                        <div class="project-image-placeholder web-gradient">
+                            <i class="fas fa-snowflake"></i>
+                            <span class="project-tag">Full-Stack</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>AeroCool OS</h3>
+                            <p class="project-desc">Blockchain-enabled cold chain monitoring system simulating IoT edge
+                                loggers and secure contracts.</p>
+                            <ul class="project-bullets">
+                                <li>React, Node.js, FastAPI, Solidity, Python, and MongoDB/PostgreSQL.</li>
+                                <li>Features edge caching, real-time dashboards, and automated Twilio alerts.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Solidity</span>
+                                <span>FastAPI</span>
+                                <span>React</span>
+                                <span>MongoDB</span>
+                                <span>Twilio</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthik048789/aerocool-os" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn" data-msg="IoT dashboard live link."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Recovr.ai -->
+                    <div class="project-card glass-panel" data-category="ai-ml">
+                        <div class="project-image-placeholder health-gradient">
+                            <i class="fas fa-heartbeat"></i>
+                            <span class="project-tag">AI/ML</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Recovr.ai</h3>
+                            <p class="project-desc">AI-powered healthcare platform analyzing medical documentation and
+                                integrating patient vitals.</p>
+                            <ul class="project-bullets">
+                                <li>Built with HTML, CSS, Express.js, Gemini API, and Python.</li>
+                                <li>Integrates X-ray report analysis, food nutrition scans, and Google Fit syncing.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Gemini API</span>
+                                <span>Python</span>
+                                <span>Express.js</span>
+                                <span>Google Fit</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Snowmass22/Recover.ai" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn"
+                                    data-msg="Vitals tracking dashboard and Gemini chat demo."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Stock Master -->
+                    <div class="project-card glass-panel" data-category="fullstack">
+                        <div class="project-image-placeholder stock-gradient">
+                            <i class="fas fa-boxes-stacked"></i>
+                            <span class="project-tag">Full-Stack</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Stock Master</h3>
+                            <p class="project-desc">Inventory and warehouse management platform tracking items and
+                                multi-warehouse transfers.</p>
+                            <ul class="project-bullets">
+                                <li>Built using HTML, CSS, Tailwind CSS, Express.js, REST API, and Python.</li>
+                                <li>Supports receipt generation, adjustments, and dynamic dashboards.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Express.js</span>
+                                <span>Tailwind CSS</span>
+                                <span>Python</span>
+                                <span>REST API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthik048789/Stock-Master" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn" data-msg="Stock tracking client panel."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Banking Management System -->
+                    <div class="project-card glass-panel" data-category="fullstack">
+                        <div class="project-image-placeholder bank-gradient">
+                            <i class="fas fa-university"></i>
+                            <span class="project-tag">Full-Stack</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Banking Management System</h3>
+                            <p class="project-desc">Secure banking application managing customer accounts, transactions,
+                                and transaction histories.</p>
+                            <ul class="project-bullets">
+                                <li>Developed using HTML, CSS, JavaScript, and Python.</li>
+                                <li>Admin panel allows complete visibility of data logs and system statistics.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>JavaScript</span>
+                                <span>HTML/CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/KibitoU7xC/banking" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn"
+                                    data-msg="Local simulator deployment details."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Railway Ticket Booking -->
+                    <div class="project-card glass-panel" data-category="system">
+                        <div class="project-image-placeholder cpp-gradient">
+                            <i class="fas fa-train"></i>
+                            <span class="project-tag">Systems</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Railway Ticket Booking</h3>
+                            <p class="project-desc">A backend booking engine utilizing Object Oriented Programming
+                                concepts in C++.</p>
+                            <ul class="project-bullets">
+                                <li>Implemented passenger structures, cancellation queues, and automated pricing rules.
+                                </li>
+                                <li>Uses core C++ structures for database-free logging.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>C++</span>
+                                <span>OOP</span>
+                                <span>Algorithms</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthik048789/Railway-ticket-booking" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn" data-msg="CLI simulator instructions."><i
+                                        class="fas fa-external-link-alt"></i> Run Guide</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: BiasX-Ray -->
+                    <div class="project-card glass-panel" data-category="ai-ml">
+                        <div class="project-image-placeholder fairness-gradient">
+                            <i class="fas fa-scale-balanced"></i>
+                            <span class="project-tag">AI / Fairness</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>BiasX-Ray</h3>
+                            <p class="project-desc">AI fairness auditing platform designed to scan, detect, and mitigate
+                                hidden bias or discrimination in machine learning systems.</p>
+                            <ul class="project-bullets">
+                                <li>FastAPI backend orchestrating data audits, group metrics calculation, and Gemini
+                                    recommendations.</li>
+                                <li>Responsive Next.js UI with interactive charts, CSV upload preview, and what-if
+                                    profile simulation.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>FastAPI</span>
+                                <span>Next.js</span>
+                                <span>Gemini API</span>
+                                <span>Python</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthik048789/solution-challenge" target="_blank"
+                                    class="project-link-btn"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn"
+                                    data-msg="Interactive AI fairness audit sandbox and reports dashboard."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 8: Quantum AI Electricity Demand Forecasting System -->
+                    <div class="project-card glass-panel" data-category="ai-ml">
+                        <div class="project-image-placeholder quantum-gradient">
+                            <i class="fas fa-bolt-lightning"></i>
+                            <span class="project-tag">Quantum AI</span>
+                        </div>
+                        <div class="project-info">
+                            <h3>Quantum AI Demand Forecasting</h3>
+                            <p class="project-desc">Quantum-enhanced forecasting and grid optimization platform built to
+                                synthesize demand patterns and automate distribution routing.</p>
+                            <ul class="project-bullets">
+                                <li>Quantum LSTM forecasting (PennyLane + Qiskit) benchmarked against classical PyTorch
+                                    LSTMs.</li>
+                                <li>QAOA-based prioritization, agentic domain validation, and a PyPSA digital twin for
+                                    power flow simulation.</li>
+                                <li>FastAPI + Streamlit dashboard with uncertainty visualization, what-if tools, and
+                                    simulator-vs-QPU analysis.</li>
+                            </ul>
+                            <div class="project-tech-tags">
+                                <span>PennyLane</span>
+                                <span>Qiskit</span>
+                                <span>PyPSA</span>
+                                <span>PyTorch</span>
+                                <span>FastAPI</span>
+                                <span>Streamlit</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karthik048789" target="_blank" class="project-link-btn"><i
+                                        class="fab fa-github"></i> Code</a>
+                                <a href="#" class="project-link-btn demo-btn"
+                                    data-msg="Interactive Streamlit dashboard and simulator visualizer."><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Hackathons & Achievements Section -->
+        <section id="hackathons" class="hackathons-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Hackathon <span class="gradient-text">Glory</span></h2>
+                <p class="section-subtitle">Real-world problem-solving under extreme deadlines</p>
+
+                <div class="hackathon-grid">
+
+                    <!-- Hackathon 1 -->
+                    <div class="hackathon-card glass-panel highlight-border">
+                        <div class="hackathon-rank"><i class="fas fa-trophy"></i> Top 4 / 120+ Teams</div>
+                        <h3>Quant-A-Thon'26</h3>
+                        <span class="hackathon-inst">RIT CHENNAI | 30-31 JUL 2026</span>
+                        <p class="hackathon-summary">Researched and developed a Quantum AI-based Smart Grid Demand
+                            Forecasting system using QLSTM and QAOA to optimize energy distribution and monitor
+                            real-time power consumption.</p>
+                        <button class="btn btn-secondary btn-sm open-media-btn" data-title="Quant-A-Thon'26"
+                            data-drive-cert="https://drive.google.com/file/d/1owKoUPbTV1IX0aovGjj7FflARe-a3HO2/view?usp=sharing"
+                            data-drive-photos="https://drive.google.com/file/d/1pGoyGDnlY4uqz709xiiuSMwiDlRMtQ8j/view?usp=sharing"
+                            data-details="Ranked 4th out of 120+ competing groups from leading engineering institutes.">
+                            View Credentials & Photos
+                        </button>
+                    </div>
+
+                    <!-- Hackathon 2 -->
+                    <div class="hackathon-card glass-panel">
+                        <div class="hackathon-rank"><i class="fas fa-award"></i> Top 15 / 78 Teams</div>
+                        <h3>Ignisia AI Hackathon</h3>
+                        <span class="hackathon-inst">MIT WPU PUNE | 03-04 APR 2026</span>
+                        <p class="hackathon-summary">Contributed to IGNISIA, an AI-driven satellite methane detection
+                            platform, implementing physics-informed dispersion modeling, UNet segmentation, and
+                            full-stack API integration for real-time emission monitoring.
+                        </p>
+                        <button class="btn btn-secondary btn-sm open-media-btn" data-title="Ignisia AI Hackathon"
+                            data-drive-cert="https://drive.google.com/file/d/1zEHlAutSPehFgTzcF4aW7F3aV6BemvGf/view?usp=sharing"
+                            data-drive-photos="https://drive.google.com/file/d/1uhLznQASqzjACquBpgJJSkFm7vACw6AH/view?usp=sharing"
+                            data-details="Showcased advanced medical report querying. Staged at Top 15.">
+                            View Credentials & Photos
+                        </button>
+                    </div>
+
+                    <!-- Hackathon 3 -->
+                    <div class="hackathon-card glass-panel highlight-border">
+                        <div class="hackathon-rank"><i class="fas fa-trophy"></i> Top 4 / 40+ Teams</div>
+                        <h3>YBIT Hackathon</h3>
+                        <span class="hackathon-inst">Yashwantrao Bhonsale Institute | 24-25 MAR 2026</span>
+                        <p class="hackathon-summary">Developed AeroCool OS, a Hybrid Web3 command center for smart
+                            cold-chain logistics featuring real-time IoT telemetry, exception-based blockchain logging,
+                            and automated alert systems.</p>
+                        <button class="btn btn-secondary btn-sm open-media-btn" data-title="YBIT Hackathon"
+                            data-drive-cert="https://drive.google.com/file/d/1l2emzuTWKrRJmu557sFTo1lFscXEfmrP/view?usp=sharing"
+                            data-drive-photos="https://drive.google.com/drive/folders/your-photos-placeholder-link-ybit"
+                            data-details="High-performing, fully-responsive dashboard crafted within 24h.">
+                            View Credentials & Photos
+                        </button>
+                    </div>
+
+                    <!-- Hackathon 4 -->
+                    <div class="hackathon-card glass-panel">
+                        <div class="hackathon-rank"><i class="fas fa-medal"></i> Top 20 / 100 Teams</div>
+                        <h3>RECKON 7.0</h3>
+                        <span class="hackathon-inst">JIET Universe, Jodhpur | 14-15 MAR 2026</span>
+                        <p class="hackathon-summary">Engineered secure cryptographic logs in public distributed systems,
+                            establishing reliable authentication protocols.</p>
+                        <button class="btn btn-secondary btn-sm open-media-btn" data-title="RECKON 7.0"
+                            data-drive-cert="https://drive.google.com/file/d/1ZNCTehFa-Bkkw-eiYHIElQBLCa8Kc5YS/view?usp=sharing"
+                            data-drive-photos="https://drive.google.com/file/d/19XTq9kSipRkA21FA1DNBLfNQYA1XcmLN/view?usp=sharing"
+                            data-details="Ranked 20th in a nationwide smart security dev contest.">
+                            View Credentials & Photos
+                        </button>
+                    </div>
+                    <!-- Hackathon 5-->
+                    <div class="hackathon-card glass-panel">
+                        <div class="hackathon-rank"><i class="fas fa-medal"></i> Top 5 / 40 Teams</div>
+                        <h3>NIRMITH 2026</h3>
+                        <span class="hackathon-inst">Nitte Meenakshi Institute of Technology, Bengaluru | 28 - 29 APR
+                            2026</span>
+                        <p class="hackathon-summary">Developed full-stack AI pipelines integrating satellite imagery
+                            analysis, UNet deep learning models, and automated spatial data processing for industrial
+                            emission quantification.</p>
+                        <button class="btn btn-secondary btn-sm open-media-btn" data-title="NIRMITH 2026"
+                            data-drive-cert="https://drive.google.com/file/d/1tnmWGHPYnxTMZ_9ts79HW_jVJr7Frw17/view?usp=sharing"
+                            data-drive-photos="https://drive.google.com/file/d/1_TaiNzcQv2dh6iBKj8JDDOqcmHOkSuU1/view?usp=sharing"
+                            data-details="Secured 5th place out of 40 competing teams at the national-level NMIT ideathon and hackathon.">
+                            View Credentials & Photos
+                        </button>
+                    </div>
+                    <!-- Hackathon 6-->
+                    <div class="hackathon-card glass-panel">
+                        <div class="hackathon-rank"><i class="fas fa-medal"></i> Top 15 / 100 Teams</div>
+                        <h3>HackOS-ONE 2026</h3>
+                        <span class="hackathon-inst">SCANSKIP HackOS-ONE | 20-21 MAY 2026</span>
+                        <p class="hackathon-summary">Developed StockMaster, a modular Inventory Management System
+                            featuring multi-warehouse tracking, real-time stock dashboards, automated movement ledgers,
+                            and streamlined transfer/adjustment workflows.</p>
+                        <button class="btn btn-secondary btn-sm open-media-btn" data-title="HackOS-ONE 2026"
+                            data-drive-cert="https://drive.google.com/file/d/1_-v5IXsdmjKl4PTOLsVb9ZWoYkCN9zob/view?usp=sharing"
+                            data-drive-photos="https://drive.google.com/drive/folders/your-photos-placeholder-link-ybit"
+                            data-details="Ranked in the top 15 out of 100 teams nationwide in a 48-hour online AI automation challenge.">
+                            View Credentials & Photos
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Internships Section -->
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+
+                <div class="certifications-grid">
+
+                    <!-- Cert 1 -->
+                    <div class="cert-card glass-panel">
+                        <div class="cert-icon-wrapper"><i class="fas fa-microchip"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">MAY 2024</span>
+                            <h3>Artificial Intelligence Virtual Internship</h3>
+                            <p>Intensive immersion into model optimization, pipeline architecture, and foundational math
+                                of Neural Networks.</p>
+                            <a href="https://drive.google.com/file/d/1f1qYOof1oSeWYw9GHNoGwzWOBXFAFrYU/view?usp=sharing"
+                                target="_blank" class="cert-link"><i class="fab fa-google-drive"></i> View on Drive <i
+                                    class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card glass-panel">
+                        <div class="cert-icon-wrapper"><i class="fab fa-google"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">AUG 2025</span>
+                            <h3>GDG On Campus - Hack2Skill</h3>
+                            <p>Certificate of Achievement celebrating collaborative problem solving and agile cloud
+                                architectures.</p>
+                            <a href="https://drive.google.com/file/d/1m08wCRu4f65OBdlPaIKhlMn5luu9ewH0/view?usp=sharing"
+                                target="_blank" class="cert-link"><i class="fab fa-google-drive"></i> View on Drive <i
+                                    class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card glass-panel">
+                        <div class="cert-icon-wrapper"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">AUG 2025</span>
+                            <h3>Lenovo Leap NextGen Scholar</h3>
+                            <p>Selected scholar focusing on Artificial Intelligence tools, ethics in deep learning, and
+                                virtualization.</p>
+                            <a href="https://drive.google.com/file/d/1qoPcAYK60XiSIsTBaqicg2yG_P9EQzZb/view?usp=sharing"
+                                target="_blank" class="cert-link"><i class="fab fa-google-drive"></i> View on Drive <i
+                                    class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card glass-panel">
+                        <div class="cert-icon-wrapper"><i class="fas fa-shield-halved"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">JAN 2026</span>
+                            <h3>Cyber Security Virtual Internship</h3>
+                            <p>Conducted by SmartEd Innovations, analyzing penetration methods, buffer overflows, and
+                                firewalls.</p>
+                            <a href="https://drive.google.com/file/d/11Ph6LCmt14yMO1zw5hwTBInV1-g3yZV-/view?usp=sharing"
+                                target="_blank" class="cert-link"><i class="fab fa-google-drive"></i> View on Drive <i
+                                    class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Cert 5-->
+                    <div class="cert-card glass-panel">
+                        <div class="cert-icon-wrapper"><i class="fas fa-shield-halved"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">JUL 2026</span>
+                            <h3>Solution Challenge 2026 -- Hack2skill</h3>
+                            <p>Certificate of Achievement celebrating successful prototype submission and collaborative
+                                innovation in AI-powered problem-solving.</p>
+                            <a href="https://drive.google.com/file/d/1SW4VtBkpsKmCbYnSXx6CpxbmvXyR_SD3/view?usp=sharing"
+                                target="_blank" class="cert-link"><i class="fab fa-google-drive"></i> View on Drive <i
+                                    class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Cert 6-->
+                    <div class="cert-card glass-panel">
+                        <div class="cert-icon-wrapper"><i class="fas fa-shield-halved"></i></div>
+                        <div class="cert-info">
+                            <span class="cert-date">Academic year 2025-2026</span>
+                            <h3>inter-collegiate technical events</h3>
+                            <p>certificate inter-collegiate technical events</p>
+                            <a href="https://drive.google.com/file/d/1wmgA1Di_YOdKZLyxX45pywAcQAJtnOXL/view?usp=sharing"
+                                target="_blank" class="cert-link"><i class="fab fa-google-drive"></i> View on Drive <i
+                                    class="fas fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">Have a project in mind, want to discuss AI/ML, or request a vocal
+                    performance?</p>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel glass-panel">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out. I'm always open to discussing new opportunities, creative
+                            collaborations, or mentorship.</p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span>Mail me at</span>
+                                    <a href="mailto:karthikbro2004@gmail.com">karthikbro2004@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span>Call / WhatsApp</span>
+                                    <a href="tel:+918281274071">+91 82812 74071</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span>Base Location</span>
+                                    <span>Goa, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resume-download-box">
+                            <p>Need a copy of my physical resume?</p>
+                            <!-- Styled to look like a premium download button -->
+                            <a href="https://drive.google.com/drive/folders/191WkGTmnTaEx4-VnDWRhFbW3FiRY2ySz?usp=sharing"
+                                target="_blank" class="btn btn-primary"><i class="fas fa-file-pdf"></i> Access Resume on
+                                Google Drive</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel glass-panel">
+                        <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" name="email" placeholder="john@example.com"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" name="message" rows="5"
+                                    placeholder="Let's build something awesome..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                                    class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Karthik S. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Karthik048789" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/karthik-s-754b27291/" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:karthikbro2004@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Immersive Credentials & Photos Modal -->
+    <div class="media-modal" id="media-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass-panel">
+            <button class="modal-close-btn" id="modal-close" aria-label="Close modal">&times;</button>
+            <h2 id="modal-title">Hackathon Title</h2>
+            <p id="modal-details" class="modal-desc-text">Hackathon description details appear here.</p>
+
+            <div class="modal-media-tabs">
+                <button class="modal-tab-btn active" data-tab="certificate"><i class="fas fa-certificate"></i>
+                    Credential / Certificate</button>
+                <button class="modal-tab-btn" data-tab="gallery"><i class="fas fa-image"></i> Event Photos</button>
+            </div>
+
+            <div class="modal-tab-content active" id="tab-certificate">
+                <!-- Direct certificate iframe preview -->
+                <div id="modal-cert-image-container" class="preview-image-wrapper" style="display: none;">
+                    <div class="preview-spinner" id="modal-cert-spinner"></div>
+                    <iframe id="modal-cert-iframe" src=""></iframe>
+                </div>
+                <!-- Fallback Styled Preview Card representing a Certificate -->
+                <div class="cert-mock-preview" id="modal-cert-fallback">
+                    <div class="cert-seal"><i class="fas fa-shield-halved"></i></div>
+                    <div class="cert-body">
+                        <h3>CERTIFICATE OF ACHIEVEMENT</h3>
+                        <p class="awardee">This is proudly presented to</p>
+                        <h4 class="name">KARTHIK S.</h4>
+                        <p class="reason" id="modal-cert-reason">For outstanding performance and placement in the
+                            competition.</p>
+                    </div>
+                </div>
+                <div class="modal-action-row">
+                    <a href="#" id="modal-cert-drive-link" target="_blank" class="btn btn-primary"><i
+                            class="fab fa-google-drive"></i> Open Official Certificate on Google Drive</a>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" id="tab-gallery">
+                <!-- Direct photo iframe preview -->
+                <div id="modal-photo-image-container" class="preview-image-wrapper" style="display: none;">
+                    <div class="preview-spinner" id="modal-photo-spinner"></div>
+                    <iframe id="modal-photo-iframe" src=""></iframe>
+                </div>
+                <!-- Fallback Mock Gallery -->
+                <div class="photo-mock-gallery" id="modal-photo-fallback">
+                    <div class="photo-card-mock">
+                        <div class="photo-frame">
+                            <i class="fas fa-users-rectangle"></i>
+                        </div>
+                        <p>Team Pitching & Presentation</p>
+                    </div>
+                    <div class="photo-card-mock">
+                        <div class="photo-frame">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <p>Late Night Coding & Brainstorming</p>
+                    </div>
+                </div>
+                <p class="modal-photos-tip"><i class="fas fa-info-circle"></i> Place your hackathon photography files in
+                    Google Drive and link them directly for your viewers.</p>
+                <div class="modal-action-row">
+                    <a href="#" id="modal-photos-drive-link" target="_blank" class="btn btn-secondary"><i
+                            class="fab fa-google-drive"></i> Access Event Photo Album (Google Drive)</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification System -->
+    <div id="toast-notification" class="toast">
+        <span id="toast-message">Notification message here.</span>
+    </div>
+
+    <!-- Custom Script File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
